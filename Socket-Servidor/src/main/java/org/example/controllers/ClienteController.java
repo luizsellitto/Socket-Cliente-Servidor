@@ -10,8 +10,7 @@ public class ClienteController {
     private ClienteService service = new ClienteService();
 
     @MiniPost("/criar")
-    public String criar(String json)
-    {
+    public String criar(String json) {
         String nome = json.split(":")[1]
                 .replace("\"", "")
                 .replace("}", "");
@@ -22,8 +21,7 @@ public class ClienteController {
     }
 
     @MiniGet("/listar")
-    public String listar()
-    {
+    public String listar() {
         StringBuilder sb = new StringBuilder("[");
         for (Cliente c : service.listar()) {
             sb.append("{\"id\":")

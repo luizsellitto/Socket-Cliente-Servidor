@@ -13,8 +13,7 @@ public class Servidor {
 
         System.out.println("Servidor rodando na porta 8080...");
 
-        while (true)
-        {
+        while (true) {
             Socket socket = server.accept();
 
             BufferedReader in = new BufferedReader(
